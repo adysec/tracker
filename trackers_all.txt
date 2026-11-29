@@ -2455,6 +2455,7 @@ udp://216.238.80.236:3074/announce
 udp://217.156.123.49:1337/announce
 udp://217.30.10.77:6969/announce
 udp://217.60.21.180:6969/announce
+udp://217.60.21.96:6969/announce
 udp://220.130.15.30:6969/announce
 udp://220.130.15.30:80/announce
 udp://220.200.35.117:2710/announce
@@ -3608,4 +3609,3 @@ wss://tracker.ghostchu-services.top/announce
 wss://tracker.magnetoo.io/announce
 wss://tracker.openwebtorrent.com/announce
 wss://tracker.webtorrent.dev/announce
-udp://tracker.bunk.im:6969/announce
