@@ -28,7 +28,6 @@ https://tracker.augrains.com/announce
 https://tracker.foreverpirates.co/announce
 https://tracker.gcrreen.xyz/announce
 https://tracker.hdarea.club/announce
-https://tracker.jdx3.org/announce
 https://tracker.keepfrds.com/announce
 https://tracker.kitaujisub.site/announce
 https://tracker.monikadesign.uk/announce
@@ -40,4 +39,3 @@ https://tracker.vectahosting.eu/announce
 https://tracker.vectahosting.eu:8443/announce
 https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.zhuqiy.com/announce
-https://w.wwwww.wtf/announce
