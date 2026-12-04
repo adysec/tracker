@@ -8,7 +8,6 @@ https://5.tracker.eu.org/announce
 https://bt.beatrice-raws.org/announce
 https://edge-team.cc/announce
 https://open.ftorrent.com/announce
-https://retracker.x2k.ru/announce
 https://retracker2.x2k.ru/announce
 https://t.213891.xyz/announce
 https://t1.hloli.org/announce
@@ -19,6 +18,7 @@ https://tr-zhuqiy-2.dgj055.icu/announce
 https://tr.nyacat.pw/announce
 https://tr.torland.ga/announce
 https://tr2.trkb.ru/announce
+https://track3r.site/announce
 https://tracker-zhuqiy.dgj055.icu/announce
 https://tracker.7471.top/announce
 https://tracker.aburaya.live/announce
