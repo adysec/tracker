@@ -1148,6 +1148,7 @@ http://smurfsoft.com:6969/announce
 http://sound-park.world:443/announce
 http://sparkle.ghostchu-services.top:443/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://sugoi.pomf.se/announce
 http://sukebei.tracker.wf:8888/announce
 http://supertracker.cc.cd/announce
@@ -1944,6 +1945,7 @@ https://trakx.herokuapp.com/announce
 https://trunker.ghostchu-services.top/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
+https://tycho.sytes.net/announce
 https://voxhost.fr/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
