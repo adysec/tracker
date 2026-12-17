@@ -1,5 +1,4 @@
 http://004430.xyz/announce
-http://0d.kebhana.mx:443/announce
 http://123.245.62.58:6969/announce
 http://1337.abcvg.info/announce
 http://135.125.198.235/announce
@@ -20,14 +19,11 @@ http://211.75.210.221/announce
 http://211.75.210.221:6969/announce
 http://23.81.36.29:6969/announce
 http://31.38.161.123:6969/announce
-http://34.66.57.33:11450/announce
 http://43.250.54.126:6969/announce
 http://46.188.15.49:6969/announce
 http://82.192.67.238:6969/announce
 http://85.17.12.232:6969/announce
 http://93.158.213.92:1337/announce
-http://all4nothin.net/announce
-http://bittorrent.kali.org/announce
 http://bt.beatrice-raws.org/announce
 http://bt.edwardk.info:12891/announce
 http://bt.edwardk.info:2710/announce
@@ -68,9 +64,7 @@ http://t.nyaatracker.com/announce
 http://t.overflow.biz:6969/announce
 http://torrent.arjlover.net:2710/announce
 http://torrent.fedoraproject.org:6969/announce
-http://torrent.hificode.in:6969/announce
 http://torrent.ubuntu.com:6969/announce
-http://torrentsmd.me:8080/announce
 http://tr.nyacat.pw/announce
 http://tracker-udp.anirena.com/announce
 http://tracker-zhuqiy.dgj055.icu/announce
@@ -82,12 +76,12 @@ http://tracker.auctor.tv:6969/announce
 http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
+http://tracker.dm258.cn:7070/announce
 http://tracker.edkj.club:6969/announce
 http://tracker.fansub.id/announce
 http://tracker.gcvchp.com:2710/announce
 http://tracker.gigatorrents.ws:2710/announce
 http://tracker.internetwarriors.net:1337/announce
-http://tracker.ipv6tracker.org/announce
 http://tracker.kali.org:6969/announce
 http://tracker.linkomanija.org:2710/announce
 http://tracker.minglong.org:8080/announce
@@ -97,7 +91,6 @@ http://tracker.nyaa.vc:6969/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.opentrackr.org:1337/announce
 http://tracker.openzim.org/announce
-http://tracker.plx.im:6969/announce
 http://tracker.privateseedbox.xyz:2710/announce
 http://tracker.pussytorrents.org:3000/announce
 http://tracker.qu.ax:6969/announce
@@ -106,6 +99,9 @@ http://tracker.shittyurl.org/announce
 http://tracker.torrents.observer/announce
 http://tracker.trancetraffic.com/announce
 http://tracker.xdvdz.com:2710/announce
+http://tracker.xfapi.top:6868/announce
+http://tracker.xfapi.top:7070/announce
+http://tracker.xfapi.top:9999/announce
 http://tracker.zhuqiy.com/announce
 http://tracker.zhuqiy.dgj055.icu/announce
 http://tracker1.itzmx.com:8080/announce
@@ -114,9 +110,7 @@ http://tracker2.dler.org/announce
 http://tracker3.dler.org:2710/announce
 http://tracker3.itzmx.com:6961/announce
 http://tracker3.itzmx.com:8080/announce
-http://tracker810.xyz:11450/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
-http://www.torrentsnipe.info:2701/announce
 https://004430.xyz/announce
 https://1.tracker.eu.org/announce
 https://1337.abcvg.info/announce
@@ -152,7 +146,6 @@ https://tracker.hdarea.club/announce
 https://tracker.jdx3.org/announce
 https://tracker.keepfrds.com/announce
 https://tracker.kitaujisub.site/announce
-https://tracker.linvk.com/announce
 https://tracker.monikadesign.uk/announce
 https://tracker.moviesdb.top/announce
 https://tracker.nekomi.cn/announce
@@ -162,7 +155,6 @@ https://tracker.vectahosting.eu/announce
 https://tracker.vectahosting.eu:8443/announce
 https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.zhuqiy.com/announce
-https://tycho.sytes.net/announce
 https://w.wwwww.wtf/announce
 udp://103.27.158.117:1914/announce
 udp://109.201.134.183:80/announce
@@ -173,7 +165,6 @@ udp://135.125.236.64:6969/announce
 udp://135.126.26.82:6969/announce
 udp://138.186.10.167:1337/announce
 udp://143.20.154.228:42069/announce
-udp://143.20.154.229:42069/announce
 udp://149.106.106.25:443/announce
 udp://151.242.104.187:80/announce
 udp://160.30.240.158:1337/announce
@@ -186,12 +177,12 @@ udp://184.174.97.26:6969/announce
 udp://185.121.168.96:1337/announce
 udp://185.216.179.62:25/announce
 udp://185.87.45.163:6969/announce
-udp://192.99.100.68:6969/announce
 udp://193.148.251.93:6969/announce
 udp://193.218.118.90:1337/announce
 udp://193.34.92.5:80/announce
 udp://194.169.160.46:1212/announce
 udp://194.247.183.66:6969/announce
+udp://208.83.20.20:6969/announce
 udp://209.141.59.16:6969/announce
 udp://209.141.59.25:6969/announce
 udp://211.75.205.187:6969/announce
@@ -211,6 +202,7 @@ udp://31.38.161.123:6969/announce
 udp://31.59.141.120:6969/announce
 udp://34.66.57.33:1337/announce
 udp://34.66.57.33:80/announce
+udp://38.180.157.12:2715/announce
 udp://43.154.112.29:17272/announce
 udp://43.250.54.126:6969/announce
 udp://45.134.88.121:6969/announce
@@ -222,7 +214,6 @@ udp://51.15.41.46:6969/announce
 udp://51.222.82.36:6969/announce
 udp://51.81.222.188:6969/announce
 udp://52.58.128.163:6969/announce
-udp://54.36.179.216:6969/announce
 udp://60.172.236.18:6969/announce
 udp://65.109.28.17:6969/announce
 udp://65.109.28.33:6969/announce
@@ -235,6 +226,7 @@ udp://85.17.12.232:6969/announce
 udp://85.17.55.112:6969/announce
 udp://89.149.242.167:6969/announce
 udp://89.234.156.205:451/announce
+udp://91.211.5.21:6969/announce
 udp://91.216.110.53:451/announce
 udp://93.158.213.92:1337/announce
 udp://93.158.213.92:6969/announce
@@ -243,6 +235,8 @@ udp://95.217.80.20:6969/announce
 udp://95.217.80.22:6969/announce
 udp://admin.52ywp.com:6969/announce
 udp://announce.augrains.com:6969/announce
+udp://archive.torrentonline.cc:42069/announce
+udp://atrack.pow7.com:6969/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://bttracker.debian.org:6969/announce
 udp://chihaya.toss.li:9696/announce
@@ -251,6 +245,7 @@ udp://dht.bt251.com:6969/announce
 udp://discover.curiousfacts.blog:6969/announce
 udp://evan.im:6969/announce
 udp://explodie.org:6969/announce
+udp://hidden.torrentonline.cc:42069/announce
 udp://ipv4announce.sktorrent.eu:6969/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 udp://leet-tracker.moe:1337/announce
@@ -273,14 +268,15 @@ udp://peerfect.org:6969/announce
 udp://qg.lorzl.gq:2710/announce
 udp://retracker01-msk-virt.corbina.net:80/announce
 udp://santost12.xyz:6969/announce
+udp://secure.pow7.com:6969/announce
 udp://seedpeer.net:6969/announce
-udp://serpb.vpsburti.com:6969/announce
 udp://stairs.lat:6969/announce
 udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://t.zerg.pw:1337/announce
 udp://t.zerg.pw:6969/announce
 udp://t1.itrus.su:1212/announce
+udp://t1.pow7.com:6969/announce
 udp://t1.torrentstream.org:2710/announce
 udp://t2.itrus.su:1212/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
@@ -298,7 +294,6 @@ udp://tracker.btzoo.eu:80/announce
 udp://tracker.bunk.im:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
-udp://tracker.dhitechnical.com:6969/announce
 udp://tracker.dler.com:6969/announce
 udp://tracker.dler.org:6969/announce
 udp://tracker.ducks.party:1984/announce
@@ -307,6 +302,8 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.fastpeer.top:6969/announce
 udp://tracker.fatkhoala.org:13710/announce
 udp://tracker.fatkhoala.org:13790/announce
+udp://tracker.filemail.com:6969/announce
+udp://tracker.flatuslifir.is:6969/announce
 udp://tracker.fnix.net:6969/announce
 udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
@@ -314,7 +311,6 @@ udp://tracker.ilibr.org:80/announce
 udp://tracker.internetwarriors.net:1337/announce
 udp://tracker.ixuexi.click:6969/announce
 udp://tracker.kali.org:6969/announce
-udp://tracker.linvk.com:6969/announce
 udp://tracker.novaopcj.eu.org:6969/announce
 udp://tracker.nyaa.net:6969/announce
 udp://tracker.nyaa.vc:6969/announce
@@ -326,7 +322,6 @@ udp://tracker.opentrackr.org:1337/announce
 udp://tracker.orsvarn.com:6969/announce
 udp://tracker.peerfect.org:6969/announce
 udp://tracker.playground.ru:6969/announce
-udp://tracker.plx.im:6969/announce
 udp://tracker.qu.ax:6969/announce
 udp://tracker.sbsub.com:2710/announce
 udp://tracker.segso.net:6969/announce
