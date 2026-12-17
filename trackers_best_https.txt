@@ -13,6 +13,7 @@ https://retracker2.x2k.ru/announce
 https://t.213891.xyz/announce
 https://t.zerg.pw/announce
 https://t1.hloli.org/announce
+https://torrent.opiums.eu/announce
 https://torrent.ubuntu.com/announce
 https://tr-rh-zhuqiy.dgj055.icu/announce
 https://tr-zhuqiy-1.dgj055.icu/announce
@@ -32,6 +33,7 @@ https://tracker.hdarea.club/announce
 https://tracker.jdx3.org/announce
 https://tracker.keepfrds.com/announce
 https://tracker.kitaujisub.site/announce
+https://tracker.linvk.com/announce
 https://tracker.monikadesign.uk/announce
 https://tracker.moviesdb.top/announce
 https://tracker.nekomi.cn/announce
