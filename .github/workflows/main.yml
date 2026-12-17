@@ -35,6 +35,17 @@ jobs:
       - name: Update trackers_all.txt
         shell: pwsh
         run: |
+          $successfulDownloads = 0
+          function curl($url) {
+            $content = & /usr/bin/curl --fail --location --proto-redir '=https' --max-time 30 --silent --show-error $url
+            if ($LASTEXITCODE -eq 0) {
+              $script:successfulDownloads++
+              $content
+            } else {
+              Write-Warning "Failed to fetch tracker source: $url"
+              $global:LASTEXITCODE = 0
+            }
+          }
           curl "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt" >> trackers_all.txt
           curl "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/all.txt" >> trackers_all.txt
           curl "https://raw.githubusercontent.com/chenjia404/CnTrackersList/master/all.txt" >> trackers_all.txt
@@ -73,6 +84,9 @@ jobs:
           curl "https://newtrackon.com/api/stable?include_ipv4_only_trackers=1&include_ipv6_only_trackers=1" >> trackers_all.txt
           curl "https://dns.icoa.cn/tracker/" >> trackers_all.txt
           curl "https://trackerstatus.live/?download=online" >> trackers_all.txt
+          if ($successfulDownloads -eq 0) {
+            throw "Failed to fetch any tracker sources."
+          }
 
       - name: Update rust
         run: cd tracker-checker && cargo update
