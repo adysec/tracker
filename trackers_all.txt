@@ -119,6 +119,7 @@ http://123.245.62.21:6969/announce
 http://123.245.62.37:6969/announce
 http://123.245.62.39:6969/announce
 http://123.245.62.3:6969/announce
+http://123.245.62.40:6969/announce
 http://123.245.62.41:6969/announce
 http://123.245.62.47:6969/announce
 http://123.245.62.50:6969/announce
