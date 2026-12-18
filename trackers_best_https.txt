@@ -43,6 +43,5 @@ https://tracker.vectahosting.eu/announce
 https://tracker.vectahosting.eu:8443/announce
 https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.zhuqiy.com/announce
-https://tycho.sytes.net/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
