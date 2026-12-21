@@ -293,6 +293,7 @@ http://177.215.67.242:6969/announce
 http://177.27.223.184:6969/announce
 http://177.27.223.186:6969/announce
 http://177.68.44.127:6969/announce
+http://177.68.44.239:6969/announce
 http://178.162.242.56:6969/announce
 http://178.175.143.27/announce
 http://178.33.73.26:2710/announce
@@ -2029,6 +2030,7 @@ udp://120.36.84.48:6969/announce
 udp://120.36.85.245:2710/announce
 udp://120.78.150.131:6969/announce
 udp://121.199.16.229:6969/announce
+udp://123.245.62.40:6969/announce
 udp://123.245.62.58:6969/announce
 udp://123.245.62.62:6969/announce
 udp://125.227.79.123:6969/announce
@@ -2185,6 +2187,7 @@ udp://177.215.67.242:6969/announce
 udp://177.27.223.184:6969/announce
 udp://177.27.223.186:6969/announce
 udp://177.32.238.49:6969/announce
+udp://177.68.44.239:6969/announce
 udp://178.128.94.74:6969/announce
 udp://178.156.140.15:53/announce
 udp://178.156.140.201:3074/announce
