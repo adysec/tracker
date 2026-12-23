@@ -7,6 +7,7 @@ https://5.tracker.eu.org/announce
 https://bt.beatrice-raws.org/announce
 https://colibri.parrot.run/announce
 https://edge-team.cc/announce
+https://edgev.duckdns.org/announce
 https://open.ftorrent.com/announce
 https://retracker.x2k.ru/announce
 https://retracker2.x2k.ru/announce
@@ -18,6 +19,7 @@ https://torrent.ubuntu.com/announce
 https://tr-rh-zhuqiy.dgj055.icu/announce
 https://tr-zhuqiy-1.dgj055.icu/announce
 https://tr-zhuqiy-2.dgj055.icu/announce
+https://tr.nyacat.pw/announce
 https://tr.torland.ga/announce
 https://tr2.trkb.ru/announce
 https://track3r.site/announce
