@@ -1,3 +1,4 @@
+https://004430.xyz/announce
 https://1.tracker.eu.org/announce
 https://1337.abcvg.info/announce
 https://2.tracker.eu.org/announce
@@ -34,6 +35,7 @@ https://tracker.keepfrds.com/announce
 https://tracker.kitaujisub.site/announce
 https://tracker.monikadesign.uk/announce
 https://tracker.moviesdb.top/announce
+https://tracker.nekomi.cn/announce
 https://tracker.qingwapt.org/announce
 https://tracker.shittyurl.org/announce
 https://tracker.vectahosting.eu/announce
