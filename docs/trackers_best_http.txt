@@ -1,4 +1,6 @@
 http://004430.xyz/announce
+http://0123456789nonexistent.com/announce
+http://0d.kebhana.mx:443/announce
 http://123.245.62.40:6969/announce
 http://123.245.62.58:6969/announce
 http://1337.abcvg.info/announce
@@ -17,11 +19,13 @@ http://211.75.205.188/announce
 http://211.75.205.188:6969/announce
 http://211.75.210.221/announce
 http://211.75.210.221:6969/announce
-http://23.81.36.29:6969/announce
 http://31.38.161.123:6969/announce
+http://34.66.57.33:11450/announce
+http://34.66.57.33:2701/announce
+http://34.66.57.33:2710/announce
+http://34.66.57.33:443/announce
 http://43.250.54.126:6969/announce
 http://46.188.15.49:6969/announce
-http://82.192.67.238:6969/announce
 http://85.17.12.232:6969/announce
 http://93.158.213.92:1337/announce
 http://bittorrent.kali.org/announce
@@ -53,11 +57,13 @@ http://nyaa.tracker.wf:7777/announce
 http://open.demonii.si/announce
 http://open.touki.ru/announce
 http://open.tracker.cl:1337/announce
+http://open.trackerlist.xyz/announce
 http://opentracker.lain.moscow:6969/announce
 http://opentracker.xyz/announce
 http://opentrackr.org:1337/announce
 http://retracker.x2k.ru/announce
 http://retracker01-msk-virt.corbina.net/announce
+http://seeders-paradise.org/announce
 http://static.nyap2p.com:8080/announce
 http://sukebei.tracker.wf:8888/announce
 http://t-backup.213891.xyz/announce
@@ -71,11 +77,12 @@ http://tracker-udp.anirena.com/announce
 http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.23794.top:6969/announce
 http://tracker.ali213.net:8000/announce
-http://tracker.ali213.net:8080/announce
 http://tracker.auctor.tv:6969/announce
+http://tracker.corpscorp.online/announce
 http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
+http://tracker.dump.cl:6969/announce
 http://tracker.edkj.club:6969/announce
 http://tracker.etree.org:6969/announce
 http://tracker.fansub.id/announce
@@ -87,6 +94,7 @@ http://tracker.linkomanija.org:2710/announce
 http://tracker.minglong.org:8080/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.novaopcj.eu.org:6969/announce
+http://tracker.nucozer-tracker.ml:2710/announce
 http://tracker.nyaa.vc:6969/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.opentrackr.org:1337/announce
@@ -107,3 +115,6 @@ http://tracker2.dler.org/announce
 http://tracker2.itzmx.com:6961/announce
 http://tracker3.dler.org:2710/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
+http://www.chouchou.club:8080/announce
+http://www.genesis-sp.org:2710/announce
+http://www.torrentsnipe.info:2701/announce
