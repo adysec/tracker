@@ -1,5 +1,6 @@
 wss://qot.abiir.top/announce
 wss://spacetradersapi-chatbox.herokuapp.com/announce
 wss://tracker.magnetoo.io/announce
+wss://ws.opentrackr.com:443/announce
 wss://tracker.openwebtorrent.com/announce
 wss://tracker.webtorrent.dev/announce
