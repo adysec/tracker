@@ -426,6 +426,7 @@ http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
 http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
+http://190.22.55.99:1337/announce
 http://190.22.56.137:1337/announce
 http://190.22.59.205:1337/announce
 http://190.22.63.167:1337/announce
@@ -2321,6 +2322,7 @@ udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
 udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
+udp://190.22.55.99:1337/announce
 udp://190.22.56.137:1337/announce
 udp://190.22.59.205:1337/announce
 udp://190.22.63.167:1337/announce
