@@ -15,7 +15,6 @@ https://t.213891.xyz/announce
 https://t.zerg.pw/announce
 https://t1.hloli.org/announce
 https://torrent.opiums.eu/announce
-https://torrent.ubuntu.com/announce
 https://tr-rh-zhuqiy.dgj055.icu/announce
 https://tr-zhuqiy-1.dgj055.icu/announce
 https://tr-zhuqiy-2.dgj055.icu/announce
@@ -41,5 +40,6 @@ https://tracker.shittyurl.org/announce
 https://tracker.vectahosting.eu/announce
 https://tracker.vectahosting.eu:8443/announce
 https://tracker.yume-hatsuyuki.moe/announce
+https://tracker.zhuqiy.com/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
